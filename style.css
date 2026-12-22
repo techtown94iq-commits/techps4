@@ -95,8 +95,7 @@ h1 {
     max-width: 90%;
     height: auto;
     margin: 12px auto 0;
-    border-radius: 10px;
-}
+    }
 
 a {
     text-decoration: none;
@@ -259,3 +258,14 @@ hr {
         background-position: center 4vw;
     }
 }
+
+/* Tech Town full-page background */
+html, body {
+    background-color: #ff4601 !important;
+    background-image: none !important;
+}
+body::before { display: none; }
+#menu h1, #crypto h1 { color: #ffffff !important; }
+#menu a[href*="twitter"] { color: #000000 !important; }
+h1 { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); }
+hr { background: #ffffff; }
